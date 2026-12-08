@@ -1,0 +1,11 @@
+estimator,sample,n,estimate,se,ci_low,ci_high,bias_vs_benchmark,role,note
+CF-ATT (experiment),NSW experiment,445,1847.9,1435.2,-965.0,4660.9,53.6,headline,mean out-of-bag CATE over the 185 treated
+CF-ATT (full pool),NSW treated + CPS controls,16177,2243.8,2277.7,-2220.5,6708.1,449.4,headline,mean out-of-bag CATE over the 185 treated
+CF-ATT (overlap 0.1 to 0.9),"NSW treated + CPS controls, e in [0.1, 0.9]",380,2686.1,2317.9,-1856.8,7229.1,891.8,headline,"forest fit on the full pool, averaged over the 143 treated units in the overlap set"
+"CF-ATE, all units",NSW experiment,445,1701.4,1398.4,-1039.5,4442.3,-92.9,check,mean out-of-bag CATE over all 445 units
+"CF-ATT, in-sample CATE",NSW experiment,445,1835.7,1434.3,-975.6,4646.9,41.3,check,in-sample instead of out-of-bag predictions
+"CF-ATT, in-sample CATE",NSW treated + CPS controls,16177,2122.0,2279.5,-2345.7,6589.7,327.7,check,in-sample instead of out-of-bag predictions
+"CF-ATT doubly robust (econml att_), experiment",NSW experiment,445,1584.5,1467.9,-1292.6,4461.6,-209.8,check,"divides by the propensity, unstable when overlap is poor"
+"CF-ATT doubly robust (econml att_), full pool",NSW treated + CPS controls,16177,3039.7,20230.2,-36610.8,42690.2,1245.4,check,"divides by the propensity, unstable when overlap is poor"
+"CF-ATT refit, CPS controls with logit e >= 0.01 kept","NSW treated + CPS controls, logit e >= 0.01",1572,2066.6,1990.7,-1835.2,5968.3,272.2,check,"refit on the trimmed sample, all 185 treated"
+CF-ATT refit on overlap set,"NSW treated + CPS controls, e in [0.1, 0.9]",380,2434.9,1801.9,-1096.9,5966.6,640.5,check,"refit on the 380 overlap units, 143 treated"

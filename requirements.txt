@@ -1,0 +1,13 @@
+causaldata==0.1.5
+dowhy==0.14
+doubleml==0.11.5
+econml==0.16.0
+PySensemakr==0.0.8
+pandas==2.3.3
+numpy==2.4.6
+scikit-learn==1.6.1
+scipy==1.15.3
+statsmodels==0.15.0
+matplotlib
+seaborn
+joblib

@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+outputs/checkpoints/*
+!outputs/checkpoints/.gitkeep
+
+.env
+scratch/
+.Rhistory
+
+scratch/
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.Rhistory

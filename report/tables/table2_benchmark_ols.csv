@@ -1,0 +1,5 @@
+estimator,sample,n,estimate,se,ci_low,ci_high,bias_vs_benchmark
+Difference in means (benchmark),NSW experiment,445,1794.3,671.0,479.2,3109.5,0.0
+OLS + X (HC2),NSW experiment,445,1586.5,665.5,282.2,2890.7,-207.9
+Difference in means (naive),NSW treated + CPS controls,16177,-8497.5,583.4,-9641.0,-7354.0,-10291.9
+OLS + X (HC2),NSW treated + CPS controls,16177,1183.8,629.2,-49.3,2416.9,-610.5

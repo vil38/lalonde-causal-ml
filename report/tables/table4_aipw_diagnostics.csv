@@ -1,0 +1,19 @@
+item,value
+"treated, full pool",185
+"CPS controls, full pool",15992
+treated kept in overlap,143
+CPS controls kept in overlap,237
+outcome model R-squared on CPS controls,0.478
+outcome model residual SD on CPS controls,6976.0
+mean re78 of treated,6349.1
+mean predicted untreated re78 (m0) of treated,5086.2
+share of treated with negative m0 (%),0.0
+outcome model only estimate,1263.0
+weighted correction from control residuals,237.9
+AIPW with unnormalized weights (divide by n treated),1513.3
+bootstrap reps,1000
+bootstrap reps with a propensity warning,0
+AIPW full pool bootstrap mean minus estimate,9.6
+AIPW overlap bootstrap mean minus estimate,144.8
+SD of AIPW minus IPW on the same resamples,178.6
+correlation of AIPW and IPW across resamples,0.97

@@ -1,0 +1,21 @@
+estimator,spec,estimate,se,bias_vs_benchmark,source
+Experiment: difference in means,Experiment,1794.3,671.0,0.0,results_stacked.csv
+Experiment: OLS + X (HC2),Experiment,1586.5,665.5,-207.8,results_stacked.csv
+Experiment: causal forest,Experiment,1847.9,1435.2,53.6,results_stacked.csv
+OLS + X (HC2),Main X (12 covariates),1183.8,629.2,-610.5,results_stacked.csv
+IPW-ATT,Main X (12 covariates),1584.4,761.6,-209.9,results_stacked.csv
+IPW-ATT,Overlap 0.1 to 0.9,2162.8,963.3,368.5,results_stacked.csv
+AIPW-ATT,Main X (12 covariates),1500.8,762.8,-293.5,results_stacked.csv
+AIPW-ATT,Overlap 0.1 to 0.9,1891.9,1000.3,97.6,results_stacked.csv
+DML-ATT RF,Main X (12 covariates),1558.9,720.3,-235.4,results_stacked.csv
+DML-ATT RF,Overlap 0.1 to 0.9,1845.2,864.4,50.9,results_stacked.csv
+DML-ATT lasso,Main X (12 covariates),1415.2,789.2,-379.1,results_stacked.csv
+DML-ATT lasso,Overlap 0.1 to 0.9,1791.5,959.1,-2.8,results_stacked.csv
+CF-ATT,Main X (12 covariates),2243.8,2277.7,449.5,results_stacked.csv
+CF-ATT,Overlap 0.1 to 0.9,2686.1,2317.9,891.8,results_stacked.csv
+OLS + X (HC2),No squares (10 covariates),1066.3763,628.4405,-727.9237,computed here
+IPW-ATT,No squares (10 covariates),1377.9311,,-416.3689,"computed here, point estimate only"
+AIPW-ATT,No squares (10 covariates),1487.8215,,-306.4785,"computed here, point estimate only"
+OLS + X (HC2),No earnings history (8 covariates),-3527.9888,613.6135,-5322.2888,computed here
+IPW-ATT,No earnings history (8 covariates),-3499.4275,,-5293.7275,"computed here, point estimate only"
+AIPW-ATT,No earnings history (8 covariates),-3540.948,,-5335.248,"computed here, point estimate only"

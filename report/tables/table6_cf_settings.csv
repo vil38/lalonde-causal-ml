@@ -1,0 +1,12 @@
+item,value
+estimator,"econml 0.16.0 CausalForestDML, discrete treatment, 2000 trees, honest splitting, min_samples_leaf 5 (econml default), 5-fold cross-fitting"
+nuisance models,"RandomForestRegressor and RandomForestClassifier, 200 trees, min_samples_leaf 5, max_features sqrt"
+covariates,"the 12 locked X columns: age, age2, educ, educ2, black, hisp, marr, nodegree, re74, re75, u74, u75"
+samples,"experiment = NSW treated + NSW control (445). CPS = NSW treated + CPS controls (16,177). Same treated units in both."
+average effect,ATT = mean of the forest's out-of-bag CATE over the treated units (plug-in average). Not the econml doubly robust att_ because that divides by the propensity and is unstable under poor overlap.
+intervals,"econml analytic, not bootstrap. Per-point variance from the forest's bootstrap of little bags. SE of an average = sqrt(mean of per-point variances), econml's conservative upper bound. 95% normal interval. No refit bootstrap."
+repetitions,"5 repetitions with different cross-fit splits and forest seeds. Estimate = median. SE = sqrt(median(se_k^2 + (est_k - median)^2)), the DoubleML rule used in Phase 5."
+subgroups,"u75 = 1 vs 0, nodegree = 1 vs 0, age above vs at or below the experimental median (24, 24 people exactly at it). Forest subgroup effect = mean out-of-bag CATE over the treated in the group. Experiment row = difference in means in the group (Welch SE)."
+differences,"group 1 minus group 0. SE = sqrt(se1^2 + se0^2), treats the two groups as independent. Conservative for the forests. Exploratory, no multiplicity adjustment."
+overlap sets,"logit e in [0.1, 0.9] from Phases 3 to 5 (380 units, 143 treated). Trimmed refit keeps all treated and controls with logit e >= 0.01."
+benchmark,"difference in means 1,794.3, SE 671.0"

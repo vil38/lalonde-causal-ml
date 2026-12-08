@@ -1,0 +1,5 @@
+estimator,sample,n,estimate,se,ci_low,ci_high,bias_vs_benchmark
+DML-ATT RF (full pool),NSW treated + CPS controls,16177,1558.9,720.3,147.1,2970.6,-235.5
+DML-ATT RF (overlap 0.1 to 0.9),"NSW treated + CPS controls, e in [0.1, 0.9]",380,1845.2,864.4,137.2,3539.4,50.9
+DML-ATT lasso (full pool),NSW treated + CPS controls,16177,1415.2,789.2,-109.3,2962.0,-379.2
+DML-ATT lasso (overlap 0.1 to 0.9),"NSW treated + CPS controls, e in [0.1, 0.9]",380,1791.5,959.1,-76.6,3671.2,-2.9

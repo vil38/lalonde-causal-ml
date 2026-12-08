@@ -1,0 +1,21 @@
+learner,sample,repetition,estimate,se
+random forest,full pool,1,1627.9,726.1
+random forest,full pool,2,1752.5,735.4
+random forest,full pool,3,1340.4,746.2
+random forest,full pool,4,1414.8,721.8
+random forest,full pool,5,1558.9,720.3
+random forest,overlap,1,1849.6,873.7
+random forest,overlap,2,1989.5,886.1
+random forest,overlap,3,1544.3,901.6
+random forest,overlap,4,1647.7,870.7
+random forest,overlap,5,1845.2,864.4
+lasso,full pool,1,1409.2,810.7
+lasso,full pool,2,1439.1,777.0
+lasso,full pool,3,1514.6,795.8
+lasso,full pool,4,1415.2,777.8
+lasso,full pool,5,1405.1,785.4
+lasso,overlap,1,1779.8,997.7
+lasso,overlap,2,1801.7,952.0
+lasso,overlap,3,1888.2,978.0
+lasso,overlap,4,1791.5,953.1
+lasso,overlap,5,1782.5,963.6

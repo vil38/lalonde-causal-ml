@@ -1,0 +1,4 @@
+sample,benchmark,partial_r2_with_treatment_pct,partial_r2_with_outcome_pct,adjusted_estimate,adjusted_ci_low,adjusted_ci_high
+NSW treated + CPS controls,"1x earnings history (re74, re75, u74, u75)",3.0211,73.4573,-9481.1864,-10049.8666,-8912.5061
+NSW treated + CPS controls,"1x age (age, age2)",0.3906,1.6166,622.4695,-457.8317,1702.7706
+NSW treated + CPS controls,"1x education (educ, educ2)",0.1649,0.2695,1035.0829,-51.3588,2121.5246

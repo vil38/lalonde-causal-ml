@@ -1,0 +1,13 @@
+item,value
+"treated, full pool",185
+"CPS controls, full pool",15992
+treated kept in overlap,143
+CPS controls kept in overlap,237
+"effective sample size of controls, full pool",107.6
+"effective sample size of controls, overlap",64.8
+"share of control weight on the top 10 controls, full pool (%)",24.9
+"largest single control weight share, full pool (%)",4.1
+bootstrap reps,1000
+bootstrap reps with a propensity warning,0
+full pool bootstrap mean minus estimate,20.6
+overlap bootstrap mean minus estimate,21.2

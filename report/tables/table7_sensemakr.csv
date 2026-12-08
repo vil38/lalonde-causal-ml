@@ -1,0 +1,3 @@
+sample,estimate,se_classical,t_statistic,partial_r2_treat_outcome_pct,rv_q_pct,rv_qa_pct,dof
+NSW treated + CPS controls,1183.8081,554.549,2.1347,0.0282,1.6651,0.1372,16163
+NSW experiment,1586.4526,644.0897,2.4631,1.3881,11.1813,2.3575,431

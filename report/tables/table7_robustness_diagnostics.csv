@@ -1,0 +1,40 @@
+test,estimator,metric,value
+Permuted treatment,OLS + X (HC2),share of draws at or above the original estimate,0.01
+Permuted treatment,OLS + X (HC2),"permutation p-value (one-sided, with +1)",0.012
+Permuted treatment,OLS + X (HC2),null SD over Phase 2 to 4 SE,0.7936
+Permuted treatment,OLS + X (HC2),null mean over its Monte Carlo SE,1.3531
+Random common cause,OLS + X (HC2),mean shift over SE,-0.0014
+Random common cause,OLS + X (HC2),SD of draws over SE,0.0068
+Random common cause,OLS + X (HC2),largest absolute shift,17.9411
+90% subset,OLS + X (HC2),mean shift over SE,0.0178
+90% subset,OLS + X (HC2),SD of draws over SE,0.3572
+90% subset,OLS + X (HC2),largest absolute shift,750.228
+Permuted treatment,IPW-ATT,share of draws at or above the original estimate,0.004
+Permuted treatment,IPW-ATT,"permutation p-value (one-sided, with +1)",0.006
+Permuted treatment,IPW-ATT,null SD over Phase 2 to 4 SE,0.6551
+Permuted treatment,IPW-ATT,null mean over its Monte Carlo SE,1.213
+Random common cause,IPW-ATT,mean shift over SE,0.0134
+Random common cause,IPW-ATT,SD of draws over SE,0.0749
+Random common cause,IPW-ATT,largest absolute shift,247.9399
+90% subset,IPW-ATT,mean shift over SE,0.0345
+90% subset,IPW-ATT,SD of draws over SE,0.3411
+90% subset,IPW-ATT,largest absolute shift,726.6152
+Permuted treatment,AIPW-ATT,share of draws at or above the original estimate,0.004
+Permuted treatment,AIPW-ATT,"permutation p-value (one-sided, with +1)",0.006
+Permuted treatment,AIPW-ATT,null SD over Phase 2 to 4 SE,0.6544
+Permuted treatment,AIPW-ATT,null mean over its Monte Carlo SE,1.2887
+Random common cause,AIPW-ATT,mean shift over SE,-0.0189
+Random common cause,AIPW-ATT,SD of draws over SE,0.0776
+Random common cause,AIPW-ATT,largest absolute shift,318.7465
+90% subset,AIPW-ATT,mean shift over SE,-0.0028
+90% subset,AIPW-ATT,SD of draws over SE,0.3395
+90% subset,AIPW-ATT,largest absolute shift,751.8862
+90% subset,all,rough expected SD over SE under regular asymptotics,0.3333
+Placebo outcome (re75),OLS + X (HC2),estimate over SE,-3.8332
+Placebo outcome (re75),OLS + X (HC2),"zero inside the interval (1 yes, 0 no)",0.0
+Placebo outcome (re75),IPW-ATT,estimate over SE,-2.9134
+Placebo outcome (re75),IPW-ATT,"zero inside the interval (1 yes, 0 no)",0.0
+Placebo outcome (re75),AIPW-ATT,estimate over SE,-2.9268
+Placebo outcome (re75),AIPW-ATT,"zero inside the interval (1 yes, 0 no)",0.0
+Placebo outcome (re75),DML-ATT RF,estimate over SE,-4.1451
+Placebo outcome (re75),DML-ATT RF,"zero inside the interval (1 yes, 0 no)",0.0
