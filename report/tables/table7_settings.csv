@@ -1,0 +1,14 @@
+item,value
+estimators in loops,"OLS + X (HC2 for placebo and spec table), IPW-ATT, AIPW-ATT, same code as Phases 2 to 4, one propensity fit per draw"
+placebo outcome,"re75 as outcome, X without re75 and u75 (10 covariates), bootstrap 1000 resamples with the Phase 3 and 4 draws, IPW and AIPW percentile CI, OLS normal CI with HC2"
+permuted treatment,"treatment labels permuted over all 16177 rows, 500 draws, everything refit, band is the 2.5 to 97.5 percentile of draws"
+random common cause,"one N(0,1) column added to X, 200 draws, everything refit"
+90% subset,"simple random 90% of rows without replacement (14559 rows), 200 draws, everything refit"
+seeds,"default_rng([42, k]) for the bootstrap, [42, 71, k] permutation, [42, 72, k] random cause, [42, 73, k] subset"
+sensemakr,"PySensemakr on the OLS fit with classical standard errors, q = 1, alpha = 0.05, benchmark groups at 1x"
+DoubleML,"IRM score ATTE, RF learners n_estimators 500 {'min_samples_leaf': 5, 'max_features': 'sqrt'}, 5 folds, 5 repetitions, clipping 1e-06, skipped: False"
+DoubleML sensitivity,"cf_y and cf_d scenarios [(0.01, 0.01), (0.03, 0.03), (0.05, 0.05)], rho 1, null hypothesis 0, median over repetitions"
+phase 5 reproduction,refit minus Phase 5 estimate: -0.0
+results_stacked.csv,"read only, unchanged by Phase 7 (15 rows)"
+dry run,False
+versions,"scikit-learn 1.6.1, numpy 2.4.6, pandas 2.3.3"

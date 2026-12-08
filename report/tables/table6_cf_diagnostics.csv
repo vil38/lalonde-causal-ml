@@ -1,0 +1,16 @@
+metric,value,note
+CPS controls with cross-fitted forest propensity below 0.01 (share),0.905,"logit gives 0.913 (Phase 1), median over repetitions"
+CPS treated with forest propensity below 0.05 (count of 185),25.0,these treated units have almost no comparable controls
+CPS treated with forest propensity below 0.01 (count of 185),12.0,
+Median forest propensity of the treated,0.337,
+Share of residual treatment variance carried by the treated,0.772,"sum of (T minus e)^2, the weight each unit has in the forest's treatment-variation denominator"
+Effective number of CPS controls in that variance (heuristic),102.325,"(sum r^2)^2 / sum r^4 over controls, r = T minus e. Not the same quantity as the Phase 3 and 5 effective sample sizes (108, 134)"
+Share of control variance held by the 10 heaviest controls,0.22,
+"econml doubly robust ATT, CPS full pool (estimate)",3039.7,"SE 20,230, divides by the propensity, treated with e near 0 blow it up"
+"econml doubly robust ATT, experiment (estimate)",1584.5,"SE 1,468"
+Trimming check: full-pool forest ATT,2243.8,all 185 treated
+Trimming check: refit after dropping controls with logit e < 0.01,2066.6,change -177
+Trimming check: full-pool forest averaged over the 143 overlap treated,2686.1,
+Trimming check: refit on the 380 overlap units,2434.9,change vs the 143-treated average -251
+CF-ATT (full pool) minus Phase 5 DML-ATT RF (full pool),684.9,"DML 1,558.9, SE 720.3. Forest SE is econml's conservative bound"
+CF-ATT (overlap) minus Phase 5 DML-ATT RF (overlap),840.9,"DML 1,845.2, SE 864.4"

@@ -1,0 +1,4 @@
+estimator,estimate,se,ci_low,ci_high,bias_vs_benchmark
+Outcome model only (OLS on controls),1263.0,631.6,-4.0,2546.3,-531.4
+IPW-ATT (Phase 3),1584.4,761.6,104.1,3180.6,-209.9
+AIPW-ATT,1500.8,762.8,-62.9,3081.7,-293.5

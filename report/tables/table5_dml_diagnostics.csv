@@ -1,0 +1,29 @@
+item,value
+"treated, full pool",185
+"CPS controls, full pool",15992
+"treated kept in overlap (logit score, as in Phases 3 and 4)",143
+"CPS controls kept in overlap (logit score, as in Phases 3 and 4)",237
+clipping threshold used,1e-06
+DoubleML default clipping threshold (not used),0.01
+"RF cross-fitted score exactly 0, share of CPS control predictions (%)",49.5
+"RF cross-fitted score above 0.9 for CPS controls, count (median repetition)",0
+RF max cross-fitted score of a CPS control (max over repetitions),0.928
+lasso max cross-fitted score of a CPS control (max over repetitions),0.893
+RF sum of control ATT weights (median repetition),174.9
+RF effective sample size of the controls,134.0
+RF share of control weight on the 10 heaviest controls,0.193
+RF largest control weight,8.69
+lasso sum of control ATT weights (median repetition),192.0
+lasso effective sample size of the controls,119.1
+lasso share of control weight on the 10 heaviest controls,0.233
+lasso largest control weight,6.89
+RF full pool with DoubleML default clipping 0.01,1548.3
+lasso full pool with DoubleML default clipping 0.01,1399.8
+RF full pool with normalized control weights (Phase 3 and 4 style),1573.7
+lasso full pool with normalized control weights (Phase 3 and 4 style),1408.1
+lasso full pool minus Phase 4 AIPW (cross-fitting and penalty vs plain logit and OLS),-85.7
+"RF own overlap set [0.1, 0.9]: treated, controls, units also in the logit set","151, 279, 308"
+"lasso own overlap set [0.1, 0.9]: treated, controls, units also in the logit set","143, 252, 374"
+"Phase 4 AIPW bootstrap SE, full pool (for comparison with the analytic SEs)",762.8
+"cross-fitting seconds, random forest",68.0
+"cross-fitting seconds, lasso",115.0

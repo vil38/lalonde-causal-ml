@@ -1,0 +1,14 @@
+item,value
+estimator,"DoubleMLIRM, score ATTE, no weights argument for the full pool"
+data,"16177 rows, 12 locked X columns, outcome re78"
+folds and repetitions,"5 folds, 5 repetitions of cross-fitting"
+aggregation over repetitions,"median estimate, standard error from the median of the upper 95% bounds"
+headline learners,"random forest outcome and propensity models, 500 trees, min_samples_leaf 5, max_features sqrt, not tuned"
+check learners,"LassoCV outcome model, L1 logistic propensity model with 5-fold CV penalty, inputs standardized"
+propensity clipping,"1e-06, as in Phases 3 and 4 (DoubleML default is 0.01, which would lift the weight of every control scoring below 0.01 to about 0.01)"
+normalize_ipw,False (DoubleML default). The normalized version is in the diagnostics
+overlap rule,"binary weights argument of DoubleMLIRM, 1 if the Phase 1 logit score is in [0.1, 0.9], same 380 units as Phases 3 and 4, nuisance models fit on the full pool"
+interval type,"95% normal intervals, estimate plus or minus 1.959964 x DoubleML analytic SE. Not bootstrap intervals"
+seed,42 for the sample splits and the learners
+doubleml version,0.11.5
+scikit-learn version,1.6.1

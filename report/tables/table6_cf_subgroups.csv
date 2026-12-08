@@ -1,0 +1,28 @@
+split,group,source,kind,n_units,n_treated,estimate,se,ci_low,ci_high
+u75,Zero 1975 earnings,"Experiment, difference in means",effect,289,111,1711.4,738.8,263.3,3159.5
+u75,Positive 1975 earnings,"Experiment, difference in means",effect,156,74,1691.4,1309.3,-874.8,4257.6
+u75,Zero 1975 earnings minus Positive 1975 earnings,"Experiment, difference in means",difference,445,185,20.0,1503.4,-2926.6,2966.6
+u75,Zero 1975 earnings,Forest on experiment,effect,111,111,1937.6,1351.9,-712.2,4587.4
+u75,Positive 1975 earnings,Forest on experiment,effect,74,74,1515.6,1559.0,-1539.9,4571.1
+u75,Zero 1975 earnings minus Positive 1975 earnings,Forest on experiment,difference,185,185,388.1,2060.5,-3650.4,4426.7
+u75,Zero 1975 earnings,Forest on CPS,effect,111,111,3859.3,2106.7,-269.7,7988.3
+u75,Positive 1975 earnings,Forest on CPS,effect,74,74,-168.9,2496.5,-5062.0,4724.2
+u75,Zero 1975 earnings minus Positive 1975 earnings,Forest on CPS,difference,185,185,3961.6,3276.9,-2460.9,10384.1
+nodegree,No high school degree,"Experiment, difference in means",effect,348,131,1154.0,751.1,-318.1,2626.2
+nodegree,High school degree,"Experiment, difference in means",effect,97,54,3192.0,1450.2,349.6,6034.4
+nodegree,No high school degree minus High school degree,"Experiment, difference in means",difference,445,185,-2038.0,1633.2,-5239.0,1163.0
+nodegree,No high school degree,Forest on experiment,effect,131,131,1485.9,1387.5,-1233.6,4205.4
+nodegree,High school degree,Forest on experiment,effect,54,54,2338.5,1552.1,-703.6,5380.5
+nodegree,No high school degree minus High school degree,Forest on experiment,difference,185,185,-876.1,2087.9,-4968.3,3216.1
+nodegree,No high school degree,Forest on CPS,effect,131,131,2144.4,2195.7,-2159.0,6447.9
+nodegree,High school degree,Forest on CPS,effect,54,54,2484.7,2434.0,-2285.9,7255.2
+nodegree,No high school degree minus High school degree,Forest on CPS,difference,185,185,-221.3,3289.9,-6669.5,6226.9
+age,Age above 24,"Experiment, difference in means",effect,218,97,3100.9,1102.4,940.2,5261.6
+age,Age 24 or below,"Experiment, difference in means",effect,227,88,370.2,696.7,-995.2,1735.7
+age,Age above 24 minus Age 24 or below,"Experiment, difference in means",difference,445,185,2730.6,1304.1,174.7,5286.6
+age,Age above 24,Forest on experiment,effect,97,97,2652.2,1632.4,-547.3,5851.7
+age,Age 24 or below,Forest on experiment,effect,88,88,895.0,1207.6,-1471.9,3261.9
+age,Age above 24 minus Age 24 or below,Forest on experiment,difference,185,185,1690.9,2012.7,-2254.0,5635.8
+age,Age above 24,Forest on CPS,effect,97,97,4056.5,2728.8,-1291.8,9404.9
+age,Age 24 or below,Forest on CPS,effect,88,88,206.7,1627.8,-2983.8,3397.3
+age,Age above 24 minus Age 24 or below,Forest on CPS,difference,185,185,3797.0,3186.7,-2448.9,10042.8

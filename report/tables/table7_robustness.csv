@@ -1,0 +1,15 @@
+test,estimator,estimate,se,ci_low,ci_high,interval,expected,original,shift,reps
+Placebo outcome (re75),OLS + X (HC2),-1058.9481,276.2562,-1600.4003,-517.4959,normal (HC2),0,,,0
+Placebo outcome (re75),IPW-ATT,-1468.6163,504.0914,-2535.4648,-581.7025,percentile bootstrap,0,,,1000
+Placebo outcome (re75),AIPW-ATT,-1542.9978,527.1975,-2725.9961,-688.3785,percentile bootstrap,0,,,1000
+Placebo outcome (re75),Experiment: difference in means,265.1463,305.0443,-332.7295,863.0221,normal (Welch),0,,,0
+Placebo outcome (re75),DML-ATT RF,-1171.5132,282.6283,-1724.9754,-617.5725,normal (DoubleML analytic),0,,,5
+Permuted treatment,OLS + X (HC2),30.216,499.3258,-1000.2657,1073.9736,2.5 to 97.5 percentile of draws,0,1183.8081,,500
+Permuted treatment,IPW-ATT,27.0653,498.9348,-1002.3375,1057.6588,2.5 to 97.5 percentile of draws,0,1584.4021,,500
+Permuted treatment,AIPW-ATT,28.7669,499.1527,-1007.6476,1071.0797,2.5 to 97.5 percentile of draws,0,1500.8132,,500
+Random common cause,OLS + X (HC2),1182.9542,4.2902,1170.042,1191.9159,2.5 to 97.5 percentile of draws,original estimate,1183.8081,-0.8539,200
+Random common cause,IPW-ATT,1594.6169,57.0578,1477.5542,1732.1349,2.5 to 97.5 percentile of draws,original estimate,1584.4021,10.2149,200
+Random common cause,AIPW-ATT,1486.4303,59.1763,1368.9431,1610.8724,2.5 to 97.5 percentile of draws,original estimate,1500.8132,-14.3829,200
+90% subset,OLS + X (HC2),1195.0057,224.7572,724.0085,1579.2624,2.5 to 97.5 percentile of draws,original estimate,1183.8081,11.1976,200
+90% subset,IPW-ATT,1610.7112,259.7652,1073.5012,2105.3785,2.5 to 97.5 percentile of draws,original estimate,1584.4021,26.3091,200
+90% subset,AIPW-ATT,1498.6893,258.942,975.5981,2017.3279,2.5 to 97.5 percentile of draws,original estimate,1500.8132,-2.1239,200
